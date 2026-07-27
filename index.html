@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krishna Gaud | Sofa &amp; Home Furniture — Warje, Pune</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500;1,9..144,600&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F6EFE4;
+    --cream-2:#EFE4D2;
+    --charcoal:#221A15;
+    --charcoal-soft:#3A2D24;
+    --red:#D5402C;
+    --red-deep:#B22F1E;
+    --teal:#2E8C85;
+    --teal-deep:#20635E;
+    --mustard:#E2A53A;
+    --leather:#7B4B32;
+    --line: rgba(34,26,21,0.16);
+    --shadow: 0 18px 40px rgba(34,26,21,0.14);
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--charcoal);
+    font-family:'Work Sans', sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{
+    font-family:'Fraunces', serif;
+    font-weight:700;
+    line-height:1.05;
+    margin:0;
+    letter-spacing:-0.01em;
+  }
+  em{font-style:italic; color:var(--red);}
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 28px;}
+  .eyebrow{
+    font-family:'Work Sans', sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.16em;
+    font-size:12.5px;
+    font-weight:600;
+    color:var(--red-deep);
+  }
+
+  /* ---------- stitch seam signature divider ---------- */
+  .seam{
+    height:26px;
+    width:100%;
+    position:relative;
+    overflow:hidden;
+  }
+  .seam svg{width:100%; height:100%; display:block;}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(246,239,228,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 28px;
+    max-width:1180px; margin:0 auto;
+  }
+  .brand{display:flex; align-items:center; gap:12px;}
+  .brand .Q{
+    width:42px; height:42px; border-radius:50%;
+    background:var(--red);
+    color:#fff; display:flex; align-items:center; justify-content:center;
+    font-family:'Fraunces',serif; font-weight:900; font-size:22px;
+    box-shadow: 0 4px 0 var(--red-deep);
+  }
+  .brand-text{line-height:1.1;}
+  .brand-text .name{font-family:'Fraunces',serif; font-weight:700; font-size:15px;}
+  .brand-text .sub{font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--charcoal-soft); opacity:0.75;}
+  nav.links{display:flex; gap:30px; font-weight:500; font-size:14.5px;}
+  nav.links a{position:relative; padding:4px 0;}
+  nav.links a:after{
+    content:''; position:absolute; left:0; bottom:-2px; height:2px; width:0%;
+    background:var(--red); transition:width .25s ease;
+  }
+  nav.links a:hover:after{width:100%;}
+  .nav-cta{display:flex; gap:10px;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:11px 20px; border-radius:100px;
+    font-weight:600; font-size:14px;
+    border:1.5px solid transparent;
+    cursor:pointer;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn-red{background:var(--red); color:#fff; box-shadow:0 6px 0 var(--red-deep);}
+  .btn-red:hover{box-shadow:0 8px 0 var(--red-deep);}
+  .btn-outline{border-color:var(--charcoal); color:var(--charcoal);}
+  .btn-teal{background:var(--teal); color:#fff; box-shadow:0 6px 0 var(--teal-deep);}
+  .mobile-toggle{display:none;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    padding:70px 0 40px;
+    background:
+      radial-gradient(circle at 85% 10%, rgba(46,140,133,0.10), transparent 45%),
+      var(--cream);
+  }
+  .hero .wrap{display:grid; grid-template-columns:1.05fr 0.95fr; gap:50px; align-items:center;}
+  .hero h1{font-size:clamp(38px, 5vw, 60px);}
+  .hero p.lead{
+    margin-top:20px; font-size:18px; line-height:1.6; max-width:46ch;
+    color:var(--charcoal-soft);
+  }
+  .hero .ctas{display:flex; gap:14px; margin-top:32px; flex-wrap:wrap;}
+  .hero .specialist-strip{
+    margin-top:38px; display:flex; gap:22px; flex-wrap:wrap;
+  }
+  .specialist-strip .item{
+    display:flex; align-items:center; gap:9px; font-size:14px; font-weight:600;
+  }
+  .specialist-strip .dot{width:8px; height:8px; border-radius:50%; background:var(--red);}
+
+  .hero-art{position:relative;}
+  .hero-art .card-frame{
+    background:var(--charcoal);
+    border-radius:26px;
+    padding:34px;
+    position:relative;
+    box-shadow:var(--shadow);
+  }
+  .hero-art .tag{
+    position:absolute; top:-16px; left:28px;
+    background:var(--red); color:#fff;
+    font-family:'Fraunces',serif; font-weight:700; font-size:14px;
+    padding:9px 18px; border-radius:100px;
+    box-shadow:0 6px 0 var(--red-deep);
+  }
+  .hero-art .name-tag{
+    position:absolute; bottom:-18px; right:24px;
+    background:var(--cream); color:var(--charcoal);
+    padding:12px 20px; border-radius:14px;
+    font-family:'Fraunces',serif; font-weight:700; font-size:16px;
+    box-shadow:var(--shadow);
+  }
+  .hero-art .name-tag span{
+    display:block; font-family:'Work Sans',sans-serif; font-weight:500; font-size:11.5px;
+    color:var(--charcoal-soft); letter-spacing:0.04em; text-transform:uppercase;
+  }
+
+  /* ---------- services ---------- */
+  .section{padding:86px 0;}
+  .section-head{max-width:640px; margin:0 auto 46px; text-align:center;}
+  .section-head h2{font-size:clamp(30px,3.6vw,44px); margin-top:10px;}
+  .section-head p{margin-top:14px; color:var(--charcoal-soft); font-size:16.5px; line-height:1.6;}
+
+  .services{background:var(--charcoal); color:var(--cream);}
+  .services .section-head p{color:rgba(246,239,228,0.7);}
+  .cards3{display:grid; grid-template-columns:repeat(3,1fr); gap:26px;}
+  .service-card{
+    background:var(--charcoal-soft);
+    border:1.5px dashed rgba(246,239,228,0.28);
+    border-radius:20px;
+    padding:32px 28px;
+    position:relative;
+  }
+  .service-card .icon{
+    width:58px; height:58px; border-radius:16px;
+    display:flex; align-items:center; justify-content:center;
+    margin-bottom:22px;
+  }
+  .service-card h3{font-size:21px; color:var(--cream); margin-bottom:10px;}
+  .service-card p{font-size:14.5px; line-height:1.6; color:rgba(246,239,228,0.68);}
+  .icon.i1{background:var(--red);}
+  .icon.i2{background:var(--teal);}
+  .icon.i3{background:var(--mustard);}
+
+  /* ---------- showroom ---------- */
+  .showroom{background:var(--cream);}
+  .room-block{display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;}
+  .room-block + .room-block{margin-top:90px;}
+  .room-block.reverse{grid-template-columns:1fr 1fr;}
+  .room-block.reverse .room-copy{order:2;}
+  .room-copy h3{font-size:clamp(26px,3vw,36px); margin-top:8px;}
+  .room-copy p{margin-top:16px; color:var(--charcoal-soft); font-size:16px; line-height:1.65; max-width:42ch;}
+  .swatches{display:flex; gap:12px; margin-top:22px;}
+  .swatch{width:34px; height:34px; border-radius:50%; border:3px solid var(--cream); box-shadow:0 0 0 1.5px var(--line);}
+
+  .chair-row{display:flex; align-items:flex-end; justify-content:center; gap:0px;}
+  .chair-row svg{width:33%; max-width:190px;}
+
+  .bed-scene{
+    background:var(--charcoal); border-radius:24px; padding:26px;
+    box-shadow:var(--shadow);
+  }
+
+  /* ---------- about ---------- */
+  .about{background:var(--teal); color:#fff; position:relative; overflow:hidden;}
+  .about .wrap{display:grid; grid-template-columns:0.85fr 1.15fr; gap:60px; align-items:center;}
+  .about .portrait{
+    background:var(--charcoal);
+    border-radius:22px; aspect-ratio:1/1;
+    display:flex; align-items:center; justify-content:center;
+    position:relative;
+  }
+  .about .badge{
+    position:absolute; bottom:-18px; left:-18px;
+    background:var(--mustard); color:var(--charcoal);
+    padding:14px 20px; border-radius:16px;
+    font-family:'Fraunces',serif; font-weight:700; font-size:14px;
+    box-shadow:var(--shadow); line-height:1.3;
+  }
+  .about h2{font-size:clamp(28px,3.4vw,40px); color:#fff;}
+  .about .eyebrow{color:#fff; opacity:0.85;}
+  .about p.lead{margin-top:18px; font-size:17px; line-height:1.7; max-width:52ch; color:rgba(255,255,255,0.92);}
+  .about ul{margin-top:26px; padding:0; list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:14px 24px;}
+  .about li{display:flex; gap:10px; font-size:14.5px; font-weight:600; align-items:flex-start;}
+  .about li .tick{
+    width:20px; height:20px; border-radius:50%; background:#fff; color:var(--teal-deep);
+    flex-shrink:0; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:900;
+  }
+
+  /* ---------- contact ---------- */
+  .contact{background:var(--cream);}
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:50px;}
+  .contact-card{
+    background:var(--charcoal); color:var(--cream);
+    border-radius:24px; padding:44px;
+    box-shadow:var(--shadow);
+  }
+  .contact-card h2{color:#fff; font-size:clamp(26px,3vw,34px);}
+  .contact-card p.lead{margin-top:14px; color:rgba(246,239,228,0.72); font-size:15.5px; line-height:1.6; max-width:40ch;}
+  .contact-rows{margin-top:32px; display:flex; flex-direction:column; gap:20px;}
+  .contact-row{display:flex; gap:16px; align-items:flex-start;}
+  .contact-row .ic{
+    width:42px; height:42px; border-radius:12px; background:rgba(246,239,228,0.1);
+    display:flex; align-items:center; justify-content:center; flex-shrink:0;
+  }
+  .contact-row .label{font-size:11.5px; text-transform:uppercase; letter-spacing:0.08em; color:var(--mustard); font-weight:700;}
+  .contact-row .value{font-size:16px; font-weight:600; margin-top:3px;}
+  .contact-ctas{display:flex; gap:12px; margin-top:34px; flex-wrap:wrap;}
+
+  .map-frame{border-radius:24px; overflow:hidden; box-shadow:var(--shadow); border:1px solid var(--line);}
+  .map-frame iframe{width:100%; height:100%; min-height:420px; border:0; display:block;}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--charcoal); color:rgba(246,239,228,0.65); padding:40px 0 30px;}
+  .foot-row{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;}
+  .foot-brand{display:flex; align-items:center; gap:12px; color:var(--cream);}
+  .foot-brand .Q{
+    width:34px; height:34px; border-radius:50%; background:var(--red); color:#fff;
+    display:flex; align-items:center; justify-content:center; font-family:'Fraunces',serif; font-weight:900;
+  }
+  footer .fine{font-size:13px;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:900px){
+    nav.links{display:none;}
+    .mobile-toggle{display:block;}
+    .hero .wrap{grid-template-columns:1fr;}
+    .hero-art{order:-1;}
+    .cards3{grid-template-columns:1fr;}
+    .room-block, .room-block.reverse{grid-template-columns:1fr; gap:34px;}
+    .room-block.reverse .room-copy{order:0;}
+    .about .wrap{grid-template-columns:1fr;}
+    .contact-grid{grid-template-columns:1fr;}
+    .about ul{grid-template-columns:1fr;}
+    .foot-row{flex-direction:column; align-items:flex-start;}
+  }
+  @media (max-width:520px){
+    .nav-cta .btn span.txt{display:none;}
+    .hero{padding:44px 0 30px;}
+    .section{padding:60px 0;}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="brand">
+      <div class="Q">K</div>
+      <div class="brand-text">
+        <div class="name">SOFA &amp; HOME FURNITURE</div>
+        <div class="sub">Krishna Gaud · Warje, Pune</div>
+      </div>
+    </div>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#showroom">Showroom</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-outline" href="tel:+917758968837"><span class="txt">Call</span> 📞</a>
+      <a class="btn btn-red" href="https://wa.me/917758968837" target="_blank" rel="noopener"><span class="txt">WhatsApp</span> 💬</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">Cushion · Sofa · Mattress — New &amp; Repairing</p>
+      <h1>Furniture that holds<br>its shape, <em>and yours.</em></h1>
+      <p class="lead">Krishna Gaud brings twenty-plus years of upholstery craft to Warje — building new sofas and mattresses to order, and bringing tired old ones back to life, stitch by stitch.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="https://wa.me/917758968837" target="_blank" rel="noopener">Chat on WhatsApp →</a>
+        <a class="btn btn-outline" href="tel:+917758968837">Call +91 77589 68837</a>
+      </div>
+      <div class="specialist-strip">
+        <div class="item"><span class="dot"></span>New sofa &amp; couch making</div>
+        <div class="item"><span class="dot" style="background:var(--teal)"></span>Cushion refilling &amp; repair</div>
+        <div class="item"><span class="dot" style="background:var(--mustard)"></span>Mattress repairing</div>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="card-frame">
+        <div class="tag">Q · Since day one</div>
+        <svg viewBox="0 0 460 320" xmlns="http://www.w3.org/2000/svg">
+          <!-- sofa illustration -->
+          <rect x="30" y="150" width="400" height="130" rx="22" fill="#2E8C85"/>
+          <rect x="30" y="120" width="400" height="70" rx="20" fill="#37A199"/>
+          <rect x="18" y="140" width="55" height="130" rx="20" fill="#20635E"/>
+          <rect x="387" y="140" width="55" height="130" rx="20" fill="#20635E"/>
+          <rect x="55" y="100" width="115" height="90" rx="18" fill="#E2A53A"/>
+          <rect x="185" y="100" width="115" height="90" rx="18" fill="#F6EFE4"/>
+          <rect x="315" y="100" width="115" height="90" rx="18" fill="#D5402C"/>
+          <line x1="55" y1="145" x2="170" y2="145" stroke="#c98a20" stroke-width="2" stroke-dasharray="6 6"/>
+          <line x1="185" y1="145" x2="300" y2="145" stroke="#cbbfa8" stroke-width="2" stroke-dasharray="6 6"/>
+          <line x1="315" y1="145" x2="430" y2="145" stroke="#a72e1e" stroke-width="2" stroke-dasharray="6 6"/>
+          <rect x="30" y="255" width="30" height="45" rx="6" fill="#3A2D24"/>
+          <rect x="400" y="255" width="30" height="45" rx="6" fill="#3A2D24"/>
+        </svg>
+        <div class="name-tag">Krishna Gaud<span>Founder &amp; Specialist</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="seam">
+  <svg viewBox="0 0 1200 26" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <line x1="0" y1="13" x2="1200" y2="13" stroke="#221A15" stroke-width="1.4" stroke-dasharray="10 10" opacity="0.22"/>
+  </svg>
+</div>
+
+<!-- SERVICES -->
+<section class="section services" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">What we do</p>
+      <h2>One workshop, three crafts</h2>
+      <p>Every piece that leaves the workshop is measured, stitched and stuffed by hand — whether it's brand new or getting a second life.</p>
+    </div>
+    <div class="cards3">
+      <div class="service-card">
+        <div class="icon i1">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#fff" stroke-width="2"/><path d="M8 12h8" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Cushion Work</h3>
+        <p>Refilling, re-covering and reshaping cushions — foam, fibre or cotton, matched to how firm you like it.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon i2">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 17v-4a4 4 0 014-4h8a4 4 0 014 4v4" stroke="#fff" stroke-width="2" stroke-linecap="round"/><rect x="3" y="17" width="18" height="4" rx="1.5" stroke="#fff" stroke-width="2"/></svg>
+        </div>
+        <h3>Sofa &amp; Couch — New &amp; Repairing</h3>
+        <p>Custom-built sofas to your size and fabric, plus reupholstery for frames, springs and worn covers.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon i3">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="3" y="9" width="18" height="8" rx="2" stroke="#fff" stroke-width="2"/><path d="M3 17v2M21 17v2" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Mattress Repairing</h3>
+        <p>Restuffing, coir and foam replacement, and stitching for mattresses that have gone soft in the middle.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="seam">
+  <svg viewBox="0 0 1200 26" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <line x1="0" y1="13" x2="1200" y2="13" stroke="#221A15" stroke-width="1.4" stroke-dasharray="10 10" opacity="0.22"/>
+  </svg>
+</div>
+
+<!-- SHOWROOM -->
+<section class="section showroom" id="showroom">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Take a look inside</p>
+      <h2>From the living room to the bedroom</h2>
+    </div>
+
+    <div class="room-block">
+      <div class="room-copy">
+        <p class="eyebrow">The Living Room</p>
+        <h3>Armchairs in every mood</h3>
+        <p>Rounded wingbacks, boxy accent chairs, deep-buttoned backs — pick a silhouette and Krishna will cover it in the fabric you choose.</p>
+        <div class="swatches">
+          <div class="swatch" style="background:#9C8A83"></div>
+          <div class="swatch" style="background:#EDE6D8"></div>
+          <div class="swatch" style="background:#E2A53A"></div>
+        </div>
+      </div>
+      <div class="room-art">
+        <div class="chair-row">
+          <svg viewBox="0 0 140 200" xmlns="http://www.w3.org/2000/svg">
+            <rect x="15" y="40" width="110" height="140" rx="20" fill="#9C8A83"/>
+            <rect x="5" y="30" width="130" height="55" rx="18" fill="#8A776F"/>
+            <rect x="0" y="80" width="30" height="90" rx="14" fill="#786357"/>
+            <rect x="110" y="80" width="30" height="90" rx="14" fill="#786357"/>
+            <rect x="20" y="175" width="14" height="20" fill="#3A2D24"/>
+            <rect x="106" y="175" width="14" height="20" fill="#3A2D24"/>
+          </svg>
+          <svg viewBox="0 0 140 220" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 60 Q20 10 70 10 Q120 10 120 60 L120 190 L20 190 Z" fill="#EDE6D8"/>
+            <rect x="10" y="95" width="26" height="95" rx="13" fill="#DDD3C0"/>
+            <rect x="104" y="95" width="26" height="95" rx="13" fill="#DDD3C0"/>
+            <rect x="30" y="185" width="12" height="20" fill="#3A2D24"/>
+            <rect x="98" y="185" width="12" height="20" fill="#3A2D24"/>
+          </svg>
+          <svg viewBox="0 0 140 200" xmlns="http://www.w3.org/2000/svg">
+            <rect x="15" y="40" width="110" height="140" rx="20" fill="#E2A53A"/>
+            <rect x="5" y="30" width="130" height="55" rx="18" fill="#D6952E"/>
+            <rect x="0" y="80" width="30" height="90" rx="14" fill="#BF8228"/>
+            <rect x="110" y="80" width="30" height="90" rx="14" fill="#BF8228"/>
+            <rect x="55" y="60" width="30" height="30" rx="6" fill="#F6EFE4" opacity="0.85"/>
+            <rect x="20" y="175" width="14" height="20" fill="#3A2D24"/>
+            <rect x="106" y="175" width="14" height="20" fill="#3A2D24"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="room-block reverse">
+      <div class="room-copy">
+        <p class="eyebrow">The Bedroom</p>
+        <h3>Mattresses built to last, beds built to match</h3>
+        <p>Firm, medium or plush — every mattress is stitched to hold its shape for years, not months, and finished to sit right with the bed frame you already own.</p>
+      </div>
+      <div class="room-art">
+        <div class="bed-scene">
+          <svg viewBox="0 0 460 260" xmlns="http://www.w3.org/2000/svg">
+            <rect x="40" y="30" width="30" height="150" rx="8" fill="#5A4030"/>
+            <rect x="30" y="60" width="400" height="130" rx="16" fill="#7B4B32"/>
+            <rect x="45" y="80" width="370" height="90" rx="14" fill="#F6EFE4"/>
+            <rect x="55" y="90" width="110" height="35" rx="10" fill="#EDE6D8"/>
+            <rect x="175" y="90" width="110" height="35" rx="10" fill="#EDE6D8"/>
+            <rect x="55" y="130" width="350" height="30" rx="10" fill="#D5402C" opacity="0.85"/>
+            <circle cx="20" cy="200" r="26" fill="#3A2D24"/>
+            <rect x="8" y="150" width="24" height="50" rx="6" fill="#5A4030"/>
+            <circle cx="440" cy="200" r="26" fill="#3A2D24"/>
+            <rect x="428" y="150" width="24" height="50" rx="6" fill="#5A4030"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="portrait">
+      <svg width="70%" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="80" r="46" fill="#E2A53A"/>
+        <path d="M30 190 Q30 120 100 120 Q170 120 170 190 Z" fill="#D5402C"/>
+      </svg>
+      <div class="badge">Specialist in<br>Cushion, Sofa &amp; Mattress</div>
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow">The person behind the stitching</p>
+      <h2>Krishna Gaud</h2>
+      <p class="lead">Based on Canal Road in Warje, Krishna runs a hands-on furniture practice built around one idea: good upholstery should be repaired, not replaced. New pieces are made to the same standard.</p>
+      <ul>
+        <li><span class="tick">✓</span>New sofas, made to measure</li>
+        <li><span class="tick">✓</span>Full reupholstery &amp; frame repair</li>
+        <li><span class="tick">✓</span>Cushion refilling, any firmness</li>
+        <li><span class="tick">✓</span>Mattress restuffing &amp; repair</li>
+        <li><span class="tick">✓</span>Home visits across Warje, Pune</li>
+        <li><span class="tick">✓</span>Fabric &amp; foam sourced for you</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Bring your sofa back to life</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h2>Visit or call the workshop</h2>
+        <p class="lead">Drop by with a fabric swatch, send a photo of the piece over WhatsApp, or just call to talk through what needs doing.</p>
+        <div class="contact-rows">
+          <div class="contact-row">
+            <div class="ic">📍</div>
+            <div>
+              <div class="label">Address</div>
+              <div class="value">Dangat Estate, Canal Road, Warje,<br>Pune – 411058</div>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="ic">📞</div>
+            <div>
+              <div class="label">Phone</div>
+              <div class="value">+91 77589 68837</div>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="ic">🛠️</div>
+            <div>
+              <div class="label">Speciality</div>
+              <div class="value">Cushion, Sofa, Mattress — New &amp; Repairing</div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-ctas">
+          <a class="btn btn-teal" href="https://wa.me/917758968837" target="_blank" rel="noopener">Message on WhatsApp</a>
+          <a class="btn" style="border:1.5px solid rgba(246,239,228,0.4); color:var(--cream);" href="tel:+917758968837">Call now</a>
+        </div>
+      </div>
+      <div class="map-frame">
+        <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Dangat+Estate+Canal+Road+Warje+Pune+411058&output=embed">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-row">
+    <div class="foot-brand">
+      <div class="Q">K</div>
+      <div>
+        <div style="font-family:'Fraunces',serif; font-weight:700;">SOFA &amp; HOME FURNITURE</div>
+        <div class="fine">Krishna Gaud · Warje, Pune</div>
+      </div>
+    </div>
+    <div class="fine">© 2026 Sofa &amp; Home Furniture. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
